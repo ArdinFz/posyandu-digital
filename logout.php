@@ -1,0 +1,1 @@
+<?php require_once 'config/app.php'; if(is_logged_in()) log_activity('Logout','Keluar dari sistem'); session_destroy(); redirect('login.php');

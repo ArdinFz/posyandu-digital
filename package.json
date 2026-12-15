@@ -1,0 +1,16 @@
+{
+  "name": "posyandu-digital",
+  "private": true,
+  "scripts": {
+    "test:e2e": "node_modules\\node\\bin\\node.exe node_modules\\@playwright\\test\\cli.js test",
+    "test:e2e:report": "node_modules\\node\\bin\\node.exe node_modules\\@playwright\\test\\cli.js show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "mysql2": "^3.26.0",
+    "node": "^20.20.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

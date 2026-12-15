@@ -1,0 +1,1 @@
+</section><footer class="footer">© <?=date('Y')?> Posyandu Digital <span>•</span> Sistem Administrasi & Monitoring</footer></main><script src="assets/app.js"></script></body></html>

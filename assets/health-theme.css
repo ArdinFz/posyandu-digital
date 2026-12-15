@@ -1,0 +1,882 @@
+.app-body .main {
+    background-color: #f3f7f5;
+    background-image:
+        url("img/posyandu-pattern.svg"),
+        radial-gradient(ellipse at 92% 8%, rgba(213, 233, 221, .24), transparent 34%);
+    background-repeat: repeat, no-repeat;
+    background-size: 300px 300px, cover;
+    background-attachment: fixed, fixed;
+}
+
+.app-body .sidebar {
+    background-color: #123e34;
+    background-image:
+        url("img/sidebar-health.svg"),
+        url("img/posyandu-pattern.svg"),
+        linear-gradient(180deg, #103b31 0%, #123e34 58%, #0e342c 100%);
+    background-repeat: no-repeat, repeat, no-repeat;
+    background-size: 230px auto, 270px 270px, cover;
+    background-position: right -12px bottom 82px, 0 0, center;
+}
+
+.app-body .sidebar > * {
+    position: relative;
+    z-index: 1;
+}
+
+.app-body .sidebar > .sidebar-bubble-field {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.app-body .sidebar-bubble {
+    position: absolute;
+    display: block;
+    border: 1px solid rgba(220, 250, 234, .62);
+    border-radius: 50%;
+    background:
+        radial-gradient(ellipse at 29% 21%, rgba(255, 255, 255, .88) 0 2%, rgba(255, 255, 255, .42) 7%, transparent 25%),
+        radial-gradient(ellipse at 68% 77%, rgba(216, 255, 231, .23) 0 5%, transparent 38%),
+        radial-gradient(circle at 50% 50%, rgba(219, 248, 231, .025) 43%, rgba(217, 250, 230, .13) 73%, rgba(238, 255, 246, .46) 96%, rgba(191, 236, 208, .12) 100%);
+    box-shadow:
+        inset 1px 1px 5px rgba(255, 255, 255, .28),
+        inset -4px -5px 8px rgba(154, 224, 184, .16),
+        0 0 12px rgba(204, 245, 220, .12);
+    opacity: .78;
+    animation: posyandu-sidebar-bubble-float 15s ease-in-out infinite alternate;
+}
+
+.app-body .sidebar-bubble--one {
+    top: 27%;
+    left: 15%;
+    width: 25px;
+    height: 25px;
+    animation-delay: -7s;
+}
+
+.app-body .sidebar-bubble--two {
+    top: 41%;
+    right: 13%;
+    width: 36px;
+    height: 36px;
+    animation-name: posyandu-sidebar-bubble-float-reverse;
+    animation-duration: 18s;
+    animation-delay: -15s;
+}
+
+.app-body .sidebar-bubble--three {
+    top: 58%;
+    right: 30%;
+    width: 19px;
+    height: 19px;
+    animation-duration: 12s;
+    animation-delay: -4s;
+}
+
+.app-body .sidebar-bubble--four {
+    top: 70%;
+    left: 13%;
+    width: 31px;
+    height: 31px;
+    animation-name: posyandu-sidebar-bubble-float-reverse;
+    animation-duration: 16s;
+    animation-delay: -12s;
+}
+
+.app-body .sidebar-bubble--five {
+    top: 82%;
+    right: 18%;
+    width: 23px;
+    height: 23px;
+    animation-duration: 14s;
+    animation-delay: -9s;
+}
+
+.app-body .brand {
+    position: relative;
+    padding-bottom: 38px;
+}
+
+.app-body .brand::after {
+    position: absolute;
+    right: 12px;
+    bottom: 17px;
+    left: 12px;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(174, 218, 192, .42), rgba(174, 218, 192, .04));
+    content: "";
+}
+
+.app-body .nav-caption {
+    color: #91baa6;
+}
+
+.app-body .nav-link {
+    min-height: 45px;
+    gap: 12px;
+    padding: 7px 11px;
+    color: #d0e1d9;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.app-body .nav-link:hover {
+    background: rgba(224, 245, 233, .09);
+    color: #fff;
+    transform: translateX(2px);
+}
+
+.app-body .nav-link span:first-child {
+    display: grid;
+    width: 32px;
+    height: 32px;
+    flex: 0 0 32px;
+    place-items: center;
+    border: 1px solid rgba(201, 231, 214, .1);
+    border-radius: 10px;
+    background: rgba(225, 245, 233, .07);
+    color: #c1e0cf;
+    font-size: 15px;
+    transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+
+.app-body .nav-link:hover span:first-child,
+.app-body .nav-link.active span:first-child {
+    border-color: rgba(206, 241, 220, .2);
+    background: rgba(196, 233, 211, .17);
+    color: #effaf3;
+}
+
+.app-body .nav-link.active {
+    background: linear-gradient(100deg, rgba(89, 169, 130, .34), rgba(54, 118, 93, .2));
+    color: #fff;
+}
+
+.app-body .nav-link.active span:first-child {
+    box-shadow: 0 3px 10px rgba(8, 41, 32, .12);
+}
+
+.login-page {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 88% 18%, rgba(209, 235, 220, .46), transparent 35%),
+        #f8fbf9;
+}
+
+.login-page::after {
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    right: 0;
+    width: 52%;
+    height: 100%;
+    background-image:
+        url("img/posyandu-pattern.svg"),
+        radial-gradient(circle at 32px 38px, rgba(62, 151, 108, .1) 0 5px, transparent 6px),
+        radial-gradient(circle at 110px 84px, rgba(95, 183, 137, .08) 0 8px, transparent 9px);
+    background-repeat: repeat;
+    background-size: 300px 300px, 250px 220px, 370px 320px;
+    background-position: 0 0, 20px 34px, 95px 62px;
+    animation: posyandu-bubble-flow 38s ease-in-out infinite alternate;
+    content: "";
+    opacity: .46;
+    pointer-events: none;
+}
+
+.login-side {
+    z-index: 1;
+}
+
+.login-side::before {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    background: url("img/posyandu-pattern.svg") repeat;
+    background-size: 270px 270px;
+    content: "";
+    filter: brightness(0) invert(1);
+    opacity: .13;
+    pointer-events: none;
+}
+
+.login-side::after {
+    z-index: 0;
+    pointer-events: none;
+}
+
+.login-side > * {
+    position: relative;
+    z-index: 1;
+}
+
+.login-card-wrap {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 720px) {
+    .login-page::after {
+        width: 100%;
+        opacity: .2;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+.app-body .main {
+    position: relative;
+    isolation: isolate;
+}
+
+.app-body .main::before {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    background-image:
+        radial-gradient(circle at 28px 28px, rgba(62, 151, 108, .14) 0 5px, transparent 6px),
+        radial-gradient(circle at 74px 96px, rgba(95, 183, 137, .11) 0 9px, transparent 10px),
+        radial-gradient(circle at 155px 50px, rgba(67, 151, 108, .08) 0 4px, transparent 5px);
+    background-repeat: repeat;
+    background-size: 220px 180px, 310px 250px, 390px 320px;
+    background-position: 0 0, 20px 34px, 95px 62px;
+    animation: posyandu-bubble-flow 38s ease-in-out infinite alternate;
+    content: "";
+    opacity: .7;
+    pointer-events: none;
+}
+
+.app-body .main::after {
+    position: absolute;
+    z-index: 0;
+    top: 16%;
+    right: 16px;
+    width: 150px;
+    height: 150px;
+    border: 1px solid rgba(54, 145, 103, .12);
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, rgba(119, 195, 153, .12), transparent 68%);
+    box-shadow: 0 0 0 22px rgba(67, 151, 108, .025), inset 0 0 25px rgba(67, 151, 108, .04);
+    animation: posyandu-orb-float 23s ease-in-out infinite alternate;
+    content: "";
+    pointer-events: none;
+}
+
+.app-body .topbar,
+.app-body .content,
+.app-body .footer {
+    position: relative;
+    z-index: 1;
+}
+
+.app-body .nav-link {
+    position: relative;
+    overflow: hidden;
+}
+
+.app-body .nav-link::after {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    width: 7px;
+    height: 7px;
+    border: 1px solid rgba(206, 241, 220, .8);
+    border-radius: 50%;
+    content: "";
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-50%) scale(.35);
+}
+
+.app-body .nav-link:hover::after {
+    animation: posyandu-menu-bubble 1.8s ease-out infinite;
+}
+
+.login-page::before {
+    position: absolute;
+    z-index: 0;
+    top: 8%;
+    right: 10%;
+    width: 240px;
+    height: 240px;
+    border: 1px solid rgba(52, 129, 89, .12);
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, rgba(110, 184, 142, .12), transparent 68%);
+    box-shadow: 0 0 0 24px rgba(52, 129, 89, .025), inset 0 0 28px rgba(52, 129, 89, .035);
+    animation: posyandu-orb-float 23s ease-in-out infinite alternate;
+    content: "";
+    pointer-events: none;
+}
+
+.login-side::before {
+    animation: posyandu-bubble-drift 32s ease-in-out infinite alternate;
+}
+
+.login-page .brand-mark {
+    flex: 0 0 39px;
+    width: 39px;
+    height: 39px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, .7);
+    background: #fff;
+    box-shadow: 0 5px 14px rgba(8, 41, 32, .2);
+}
+
+.login-page .brand-mark img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@keyframes posyandu-bubble-drift {
+    0% {
+        transform: translate3d(0, 0, 0);
+    }
+
+    50% {
+        transform: translate3d(0, -9px, 0);
+    }
+
+    100% {
+        transform: translate3d(0, 7px, 0);
+    }
+}
+
+@keyframes posyandu-bubble-flow {
+    0% {
+        background-position: 0 0, 20px 34px, 95px 62px;
+    }
+
+    50% {
+        background-position: 0 -12px, 20px 26px, 95px 74px;
+    }
+
+    100% {
+        background-position: 0 -24px, 20px 18px, 95px 86px;
+    }
+}
+
+@keyframes posyandu-sidebar-bubble-float {
+    0% {
+        transform: translate3d(0, 0, 0) scale(.98);
+    }
+
+    50% {
+        transform: translate3d(11px, -23px, 0) scale(1.04);
+    }
+
+    100% {
+        transform: translate3d(-4px, -5px, 0) scale(1);
+    }
+}
+
+@keyframes posyandu-sidebar-bubble-float-reverse {
+    0% {
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate3d(-10px, -20px, 0) scale(1.04);
+    }
+
+    100% {
+        transform: translate3d(5px, -3px, 0) scale(.99);
+    }
+}
+
+@keyframes posyandu-orb-float {
+    0% {
+        transform: translate3d(0, 0, 0) scale(.96);
+    }
+
+    100% {
+        transform: translate3d(-12px, -18px, 0) scale(1.04);
+    }
+}
+
+@keyframes posyandu-menu-bubble {
+    0% {
+        opacity: .8;
+        transform: translateY(-50%) scale(.35);
+        box-shadow: 0 0 0 0 rgba(206, 241, 220, .34);
+    }
+
+    75% {
+        opacity: .3;
+        box-shadow: 0 0 0 7px rgba(206, 241, 220, .08);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-50%) scale(1.25);
+        box-shadow: 0 0 0 10px rgba(206, 241, 220, 0);
+    }
+}
+
+@media (max-width: 720px) {
+    .login-page::before {
+        top: 6%;
+        right: -70px;
+        width: 180px;
+        height: 180px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .app-body .sidebar-bubble,
+    .app-body .main::before,
+    .app-body .main::after,
+    .app-body .nav-link:hover::after,
+    .login-page::before,
+    .login-page::after,
+    .login-side::before {
+        animation: none !important;
+    }
+}
+
+.login-page {
+    min-height: 100vh;
+    grid-template-columns: minmax(0, 1.05fr) minmax(420px, .95fr);
+    background:
+        radial-gradient(ellipse at 83% 12%, rgba(201, 231, 214, .42), transparent 34%),
+        linear-gradient(135deg, #f8fbf9, #f0f6f2);
+}
+
+.login-page .login-bubble-field {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.login-page .login-bubble {
+    position: absolute;
+    display: block;
+    border: 1px solid rgba(187, 225, 203, .68);
+    border-radius: 50%;
+    background:
+        radial-gradient(ellipse at 29% 21%, rgba(255, 255, 255, .96) 0 2%, rgba(255, 255, 255, .58) 7%, transparent 26%),
+        radial-gradient(ellipse at 68% 77%, rgba(156, 216, 181, .2) 0 5%, transparent 38%),
+        radial-gradient(circle at 50% 50%, rgba(225, 248, 233, .02) 43%, rgba(198, 234, 212, .12) 73%, rgba(255, 255, 255, .74) 96%, rgba(169, 220, 188, .18) 100%);
+    box-shadow:
+        inset 1px 1px 6px rgba(255, 255, 255, .72),
+        inset -4px -5px 10px rgba(109, 182, 137, .13),
+        0 5px 18px rgba(47, 111, 77, .08);
+    opacity: .76;
+    animation: posyandu-login-bubble-float 17s ease-in-out infinite alternate;
+}
+
+.login-page .login-bubble--one {
+    top: 16%;
+    left: 12%;
+    width: 48px;
+    height: 48px;
+    animation-delay: -8s;
+}
+
+.login-page .login-bubble--two {
+    top: 25%;
+    left: 54%;
+    width: 29px;
+    height: 29px;
+    animation-duration: 14s;
+    animation-delay: -4s;
+}
+
+.login-page .login-bubble--three {
+    top: 66%;
+    left: 47%;
+    width: 58px;
+    height: 58px;
+    animation-name: posyandu-login-bubble-float-reverse;
+    animation-duration: 20s;
+    animation-delay: -12s;
+}
+
+.login-page .login-bubble--four {
+    right: 9%;
+    bottom: 13%;
+    width: 37px;
+    height: 37px;
+    animation-duration: 15s;
+    animation-delay: -6s;
+}
+
+.login-page .login-bubble--five {
+    top: 49%;
+    right: 4%;
+    width: 22px;
+    height: 22px;
+    animation-name: posyandu-login-bubble-float-reverse;
+    animation-duration: 13s;
+    animation-delay: -9s;
+}
+
+.login-page .login-side,
+.login-page .login-card-wrap {
+    position: relative;
+    z-index: 2;
+}
+
+.login-page .login-side {
+    isolation: isolate;
+    gap: 48px;
+    padding: clamp(36px, 6.5vw, 92px);
+    background:
+        radial-gradient(ellipse at 80% 10%, rgba(117, 194, 151, .2), transparent 32%),
+        linear-gradient(145deg, #103d33 0%, #145f4c 56%, #207a61 100%);
+}
+
+.login-page .login-side::before {
+    opacity: .1;
+}
+
+.login-page .login-side::after {
+    right: -34px;
+    bottom: 5%;
+    width: 460px;
+    max-width: 82%;
+    height: 320px;
+    background: url("img/sidebar-health.svg") center / contain no-repeat;
+    content: "";
+    font-size: 0;
+    opacity: .9;
+}
+
+.login-page .login-side .brand {
+    padding: 0;
+}
+
+.login-page .login-side .brand b {
+    color: #fff;
+    font-size: 14px;
+}
+
+.login-page .login-side .brand small {
+    color: #b6d6c6;
+}
+
+.login-page .login-copy {
+    position: relative;
+    z-index: 1;
+    max-width: 560px;
+    padding-bottom: 30px;
+}
+
+.login-page .login-copy .eyebrow {
+    color: #b7dac8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.login-page .login-copy h1 {
+    max-width: 540px;
+    margin: 18px 0;
+    font-size: clamp(36px, 4.1vw, 56px);
+    font-weight: 650;
+    letter-spacing: -1.6px;
+    line-height: 1.1;
+}
+
+.login-page .login-copy p {
+    max-width: 460px;
+    color: #d3e8dd;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.login-page .login-service-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.login-page .login-service-tags span {
+    padding: 9px 13px;
+    border: 1px solid rgba(226, 248, 235, .2);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .09);
+    color: #e4f4eb;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .2px;
+    backdrop-filter: blur(8px);
+}
+
+.login-page .login-side-footer {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #c0ddcf;
+    font-size: 11px;
+    letter-spacing: .2px;
+}
+
+.login-page .login-status-dot {
+    width: 8px;
+    height: 8px;
+    flex: 0 0 8px;
+    border-radius: 50%;
+    background: #9ee1b8;
+    box-shadow: 0 0 0 4px rgba(158, 225, 184, .12);
+}
+
+.login-page .login-card-wrap {
+    padding: clamp(24px, 5vw, 68px);
+}
+
+.login-page .login-card {
+    width: 100%;
+    max-width: 450px;
+    padding: clamp(30px, 4vw, 48px);
+    border: 1px solid rgba(219, 232, 224, .9);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, .94);
+    box-shadow: 0 24px 70px rgba(26, 75, 54, .1), 0 3px 12px rgba(26, 75, 54, .035);
+    backdrop-filter: blur(14px);
+}
+
+.login-page .login-form-heading {
+    margin-bottom: 28px;
+}
+
+.login-page .login-form-heading .eyebrow {
+    color: #348263;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.login-page .login-form-heading h2 {
+    margin: 12px 0 8px;
+    color: #1c342c;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -.8px;
+}
+
+.login-page .login-form-heading p {
+    margin: 0;
+    color: #7d8d85;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.login-page .login-card .field {
+    margin-bottom: 20px;
+}
+
+.login-page .login-card .field label {
+    margin-bottom: 8px;
+    color: #334a40;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.login-page .login-card .field input {
+    min-height: 50px;
+    padding: 13px 15px;
+    border: 1px solid #dce8e1;
+    border-radius: 11px;
+    background: #fbfdfc;
+    font-size: 13px;
+    transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.login-page .login-card .field input:focus {
+    border-color: #59a982;
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(89, 169, 130, .13);
+}
+
+.login-page .login-card > .btn {
+    min-height: 50px;
+    justify-content: center;
+    border-radius: 11px;
+    background: linear-gradient(110deg, #176b55, #21856a);
+    box-shadow: 0 8px 18px rgba(23, 107, 85, .18);
+    font-size: 13px;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.login-page .login-card > .btn:hover {
+    background: linear-gradient(110deg, #145d4a, #1d765e);
+    box-shadow: 0 11px 22px rgba(23, 107, 85, .23);
+    transform: translateY(-1px);
+}
+
+.login-page .login-security-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 21px;
+    color: #82928a;
+    font-size: 10px;
+}
+
+.login-page .login-security-icon {
+    display: grid;
+    width: 17px;
+    height: 17px;
+    place-items: center;
+    border-radius: 50%;
+    background: #e8f5ed;
+    color: #32815e;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.login-page .login-mobile-brand {
+    display: none;
+}
+
+@keyframes posyandu-login-bubble-float {
+    0% {
+        transform: translate3d(0, 0, 0) scale(.98);
+    }
+
+    50% {
+        transform: translate3d(12px, -20px, 0) scale(1.05);
+    }
+
+    100% {
+        transform: translate3d(-5px, -4px, 0) scale(1);
+    }
+}
+
+@keyframes posyandu-login-bubble-float-reverse {
+    0% {
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate3d(-10px, -18px, 0) scale(1.04);
+    }
+
+    100% {
+        transform: translate3d(5px, -3px, 0) scale(.99);
+    }
+}
+
+@media (max-width: 900px) {
+    .login-page {
+        grid-template-columns: minmax(0, 1fr) minmax(360px, .95fr);
+    }
+}
+
+@media (max-width: 720px) {
+    .login-page {
+        grid-template-columns: 1fr;
+    }
+
+    .login-page .login-bubble {
+        opacity: .9;
+    }
+
+    .login-page .login-bubble--one {
+        top: 5%;
+        left: 8%;
+    }
+
+    .login-page .login-bubble--two {
+        top: 4%;
+        right: 12%;
+        left: auto;
+    }
+
+    .login-page .login-bubble--three {
+        top: auto;
+        bottom: 8%;
+        left: 10%;
+    }
+
+    .login-page .login-bubble--four {
+        right: 27%;
+        bottom: 5%;
+    }
+
+    .login-page .login-bubble--five {
+        top: 9%;
+        right: auto;
+        left: 48%;
+    }
+
+    .login-page .login-side {
+        display: none;
+    }
+
+    .login-page .login-card-wrap {
+        min-height: 100vh;
+        padding: 22px;
+    }
+
+    .login-page .login-card {
+        max-width: 500px;
+        padding: 32px 26px;
+        border-radius: 20px;
+    }
+
+    .login-page .login-mobile-brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 34px;
+    }
+
+    .login-page .login-mobile-brand .brand-mark {
+        flex: 0 0 42px;
+        width: 42px;
+        height: 42px;
+        overflow: hidden;
+        border: 1px solid #e1ece5;
+        border-radius: 13px;
+        background: #fff;
+        box-shadow: 0 5px 14px rgba(26, 75, 54, .1);
+    }
+
+    .login-page .login-mobile-brand img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .login-page .login-mobile-brand b {
+        display: block;
+        color: #176b55;
+        font-size: 12px;
+        letter-spacing: 1.6px;
+    }
+
+    .login-page .login-mobile-brand small {
+        display: block;
+        margin-top: 4px;
+        color: #82968b;
+        font-size: 9px;
+        letter-spacing: 1.6px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .login-page .login-bubble {
+        animation: none !important;
+    }
+}
